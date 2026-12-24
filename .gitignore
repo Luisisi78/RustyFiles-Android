@@ -10,3 +10,10 @@
 /macos/Sources/rf_macFFI/include/
 /crates/rf-mac/target/
 /.agent-screenshots/
+
+# Android port
+android/.gradle/
+android/app/build/
+android/build/
+android/app/src/main/jniLibs/
+local.properties

@@ -101,6 +101,11 @@
 
 <sub>Windows, with the HyperGlass backdrop, GPU only (Settings › Appearance). The default is Mica, as in Explorer.</sub>
 
+
+## Android port (this fork)
+
+This fork adds an Android port: a Kotlin/Jetpack Compose UI in `android/` over the original Rust crates `rf-core` and `rf-archive`, bridged by `crates/rf-android-bridge` (JNI). See [README-ANDROID.md](README-ANDROID.md) for the bridge, limits and APK build, and `porting/` for the source audit. Original project by **Özer Güzel (gelenmedya)**: https://github.com/gelenmedya/rustyfiles — MIT license, see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
 ## How fast
 
 <img alt="Opening folders: rustyfiles against File Explorer, Files, Arke and Sigma" src="docs/readme/compare-speed.png" width="100%">
